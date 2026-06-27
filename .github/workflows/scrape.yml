@@ -1,0 +1,49 @@
+name: Scrape Amazon JP Tea
+
+# 排程：預設每天台灣時間 09:00（= UTC 01:00）跑一次。
+# 也可在 Actions 頁面手動觸發（workflow_dispatch）。
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+# 需要寫入權限才能把抓到的資料 commit 回 repo
+permissions:
+  contents: write
+
+# 避免兩次排程重疊
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Run scraper
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python scraper/run.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --staged --quiet; then
+            echo "沒有資料變動，跳過 commit"
+          else
+            git commit -m "data: $(date -u +%Y-%m-%dT%H:%M:%SZ) 抓取更新"
+            git push
+          fi

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon JP 茶葉追蹤儀表板</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🍵 Amazon JP 茶葉追蹤</h1>
+    <span id="updated" class="muted">載入中…</span>
+  </header>
+
+  <main>
+    <section id="error" class="error hidden"></section>
+
+    <!-- 摘要卡片 -->
+    <section class="cards" id="cards"></section>
+
+    <!-- 走勢圖 -->
+    <section class="panel">
+      <h2>歷史走勢</h2>
+      <canvas id="trendChart" height="90"></canvas>
+    </section>
+
+    <!-- 漲跌與新上架 -->
+    <section class="grid2">
+      <div class="panel">
+        <h2>📈 漲價 Top 10</h2>
+        <div id="risers" class="changelist"></div>
+      </div>
+      <div class="panel">
+        <h2>📉 降價 Top 10</h2>
+        <div id="fallers" class="changelist"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>🆕 新上架（最多 20 筆）</h2>
+      <div id="newItems" class="changelist"></div>
+    </section>
+
+    <!-- 商品表格 -->
+    <section class="panel">
+      <div class="toolbar">
+        <h2>商品清單</h2>
+        <div class="filters">
+          <select id="kwFilter"><option value="">全部關鍵字</option></select>
+          <input id="search" type="search" placeholder="搜尋標題 / 品牌…" />
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="products">
+          <thead>
+            <tr>
+              <th data-sort="title">商品</th>
+              <th data-sort="keyword">關鍵字</th>
+              <th data-sort="price" class="num">價格</th>
+              <th data-sort="stars" class="num">評分</th>
+              <th data-sort="reviews" class="num">評論數</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="muted" id="rowCount"></p>
+    </section>
+  </main>
+
+  <footer class="muted">
+    資料來源：Amazon.co.jp（透過 Apify 抓取）· 由 GitHub Actions 排程更新 · 僅供研究參考
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

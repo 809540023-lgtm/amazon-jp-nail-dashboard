@@ -1,0 +1,16 @@
+{
+  "domain": "https://www.amazon.co.jp",
+  "language": "ja",
+  "currency": "JPY",
+  "maxItemsPerKeyword": 100,
+  "maxSearchPages": 5,
+  "proxyCountry": "JP",
+  "keywords": [
+    "緑茶",
+    "抹茶",
+    "ほうじ茶",
+    "玄米茶",
+    "烏龍茶",
+    "紅茶 茶葉"
+  ]
+}

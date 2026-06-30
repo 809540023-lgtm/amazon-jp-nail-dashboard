@@ -1,0 +1,376 @@
+{
+  "runId": "20260630T121841Z",
+  "timestamp": "2026-06-30T12:18:41.162964+00:00",
+  "overall": {
+    "count": 100,
+    "avgPrice": 11832.4,
+    "medianPrice": 11684.5,
+    "minPrice": 749.0,
+    "maxPrice": 46000.0,
+    "avgRating": 4.07,
+    "totalReviews": 102543
+  },
+  "byKeyword": {
+    "フォトプリンター": {
+      "count": 100,
+      "avgPrice": 11832.4,
+      "medianPrice": 11684.5,
+      "minPrice": 749.0,
+      "maxPrice": 46000.0,
+      "avgRating": 4.07,
+      "totalReviews": 102543
+    }
+  },
+  "topSellers": [
+    {
+      "seller": "Amazon.co.jp",
+      "count": 25
+    },
+    {
+      "seller": "ホームショッピング",
+      "count": 5
+    },
+    {
+      "seller": "FUzhiJIAA",
+      "count": 4
+    },
+    {
+      "seller": "Kodak Photo Printer",
+      "count": 3
+    },
+    {
+      "seller": "Phomemo-JP",
+      "count": 2
+    },
+    {
+      "seller": "トキワカメラ【適格請求書発行事業者】",
+      "count": 2
+    },
+    {
+      "seller": "真真日上",
+      "count": 2
+    },
+    {
+      "seller": "ビーベストショップ",
+      "count": 2
+    },
+    {
+      "seller": "トレジャーマーケット 本店【インボイス対応】",
+      "count": 1
+    },
+    {
+      "seller": "fifteen’s",
+      "count": 1
+    }
+  ],
+  "comparison": {
+    "hasPrevious": false,
+    "newCount": 100,
+    "droppedCount": 0,
+    "priceChangedCount": 0,
+    "newItems": [
+      {
+        "asin": "B0F9W8N8ZD",
+        "title": "キャノン用 フォトぺーパー ZINK ZP-2030-50 スマホプリンタ用 シール紙 インク不要 スマホ写真プリント 旅行 日常記録に最適 5cm×7.6cm 50枚入 & SOLOFISクリーナー付",
+        "url": "https://www.amazon.co.jp/dp/B0F9W8N8ZD?language=ja",
+        "image": "https://m.media-amazon.com/images/I/617gCTq1TsL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ノーブランド品",
+        "seller": "トレジャーマーケット 本店【インボイス対応】",
+        "price": 4980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.03,
+        "reviews": 24,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B07G1C65CD",
+        "title": "Canon 写真用プリンター iNSPiC PV-123-GD ゴールド",
+        "url": "https://www.amazon.co.jp/dp/B07G1C65CD?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51+pJyBAFtL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": null,
+        "price": 6067.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.28,
+        "reviews": 606,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B01AHH679I",
+        "title": "エプソン コンパクトプリンター A5 カラリオミー スマホプリント PF-71",
+        "url": "https://www.amazon.co.jp/dp/B01AHH679I?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51p+B9iHGgL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "エプソン",
+        "seller": "Amazon.co.jp",
+        "price": 17800.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.07,
+        "reviews": 196,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B00ID3TDP4",
+        "title": "旧モデル Canon コンパクトフォトプリンター SELPHY CP910 PK ピンク",
+        "url": "https://www.amazon.co.jp/dp/B00ID3TDP4?language=ja",
+        "image": "https://m.media-amazon.com/images/I/81MtL77NxGL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": "fifteen’s",
+        "price": 11800.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.94,
+        "reviews": 51,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0G5NZ52HH",
+        "title": "ミニサーマルプリンター スマホ対応 ミニプリンター ラベルプリンター 小型 感熱紙1ロール付属 Bluetooth接続 AndroidとIOS対応 USB充電式 学習ノート/手帳/メモ/買い物リスト/写真アルバムに適用 モバイル ポータブル シール ミニステッカープリンタ 簡単操作 携帯に便利 クリスマスの贈り物",
+        "url": "https://www.amazon.co.jp/dp/B0G5NZ52HH?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71x5w+aH6ZL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "iZinc",
+        "seller": "Bitstyle",
+        "price": 2480.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.05,
+        "reviews": 34,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0756Z5BPN",
+        "title": "タカラトミー スマートフォン用プリンター プリントス SAKURA(桜) チェキフィルム使用 TPJ-03SA",
+        "url": "https://www.amazon.co.jp/dp/B0756Z5BPN?language=ja",
+        "image": "https://m.media-amazon.com/images/I/719L2g4j-QL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "TOMY",
+        "seller": "ワンダー×ワンダー",
+        "price": 1750.0,
+        "listPrice": 1900.0,
+        "currency": "￥",
+        "stars": 3.63,
+        "reviews": 772,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0CCXLKY4N",
+        "title": "Phomemo M04S モバイルサーマルプリンター ミニプリンター スマホ対応 53/80/110mm感熱紙対応 300dpi シール/写真/ノート/メモ/クリスマスギフトに最適です 110mm感熱紙1巻付属 日本語対応",
+        "url": "https://www.amazon.co.jp/dp/B0CCXLKY4N?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61J++4hrtpL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Phomemo",
+        "seller": "Phomemo-JP",
+        "price": 12248.0,
+        "listPrice": 13600.0,
+        "currency": "￥",
+        "stars": 4.14,
+        "reviews": 351,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0CVNFYKB2",
+        "title": "Polaroid Hi-Print + Paper Bundle - 2nd Generation Bluetooth Connected 2x3 Pocket Photo Dye-Sub Printer - White Printer + 40 Photos ハイ・プリント第2世代 インスタントプリンター 白 + 40枚カートリッジ(6438)",
+        "url": "https://www.amazon.co.jp/dp/B0CVNFYKB2?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71fKdV-vh3L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ポラロイド",
+        "seller": "Amazon.co.jp",
+        "price": 16465.0,
+        "listPrice": 19371.0,
+        "currency": "￥",
+        "stars": 4.42,
+        "reviews": 456,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0GHV9LMTD",
+        "title": "キヤノン スマホプリンター セルフィー QX20 ホワイト WH 6753C001 ＆ 純正ラベル40枚 インクセット XS-20L ＆ USBアダプター 3点セット (本体・用紙40枚・USB, ホワイト)",
+        "url": "https://www.amazon.co.jp/dp/B0GHV9LMTD?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51SwF0BE-5L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Connect Days",
+        "seller": "ホームショッピング",
+        "price": 24800.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.75,
+        "reviews": 5,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0BCNWJTWF",
+        "title": "【3点セット】Canon スマホ専用ミニフォトプリンター iNSPiC PV-223-BL 写真用 ブルー + ZINKフォトペーパー 50枚入り ＋丸形シール20枚入り",
+        "url": "https://www.amazon.co.jp/dp/B0BCNWJTWF?language=ja",
+        "image": "https://m.media-amazon.com/images/I/41C8Aust9WL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": "Amazon.co.jp",
+        "price": 19336.0,
+        "listPrice": 19438.0,
+        "currency": "￥",
+        "stars": 4.43,
+        "reviews": 38,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B09XX549QG",
+        "title": "明誠 フォトプリンター スマホプリンター コンパクト ZINK印刷技術 ARフォト写真対応 多種フィルター Bluetooth接続 操作簡单 USB充電 シールタイプフォト用紙5枚付き",
+        "url": "https://www.amazon.co.jp/dp/B09XX549QG?language=ja",
+        "image": "https://m.media-amazon.com/images/I/41UwYDVY1WL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "明誠",
+        "seller": "明誠(株)",
+        "price": 13580.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.7,
+        "reviews": 50,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B003ZX8BQE",
+        "title": "旧モデル Canon プリンター SELPHY CP800WH ホワイト",
+        "url": "https://www.amazon.co.jp/dp/B003ZX8BQE?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71WorPeH08L._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": "ｌａｍｏｕｒ",
+        "price": 12800.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.39,
+        "reviews": 60,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0B5ZZPSDL",
+        "title": "キヤノン コンパクトフォトプリンター SELPHY CP1500 ホワイト 普通",
+        "url": "https://www.amazon.co.jp/dp/B0B5ZZPSDL?language=ja",
+        "image": "https://m.media-amazon.com/images/I/41jN-gGxlZL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": "nico-Be.shop【インボイス対応】",
+        "price": 16100.0,
+        "listPrice": 18480.0,
+        "currency": "￥",
+        "stars": 4.34,
+        "reviews": 2225,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B09XDJT3P7",
+        "title": "フォトプリンター ポータブル インスタント 写真 印刷 インク不要 Bluetooth接続 ワイヤレス印刷 iOS&Android対応 USB充電 フォトプリントペーパー5枚付き",
+        "url": "https://www.amazon.co.jp/dp/B09XDJT3P7?language=ja",
+        "image": "https://m.media-amazon.com/images/I/41F8jAmHAwL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "CHUDA",
+        "seller": "chudamaoyi",
+        "price": 12222.0,
+        "listPrice": 13580.0,
+        "currency": "￥",
+        "stars": 4.0,
+        "reviews": 6,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0BDZ4J6M3",
+        "title": "キヤノン スマホ用フォトプリンタ iNSPiC PV-223 スマホプリンタ ＆ 用紙100枚 ＆ USBアダプタ セット",
+        "url": "https://www.amazon.co.jp/dp/B0BDZ4J6M3?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51FuKJgqilL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ノーブランド品",
+        "seller": "ホームショッピング",
+        "price": 22200.0,
+        "listPrice": 24480.0,
+        "currency": "￥",
+        "stars": 4.08,
+        "reviews": 37,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0DDSRDBT7",
+        "title": "富士フイルム(FUJIFILM) チェキ スマホプリンター instax mini Link3 セージグリーン INS MINI LINK3 S GREEN",
+        "url": "https://www.amazon.co.jp/dp/B0DDSRDBT7?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51P+7OXe62L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "富士フイルム(FUJIFILM)",
+        "seller": "トキワカメラ【適格請求書発行事業者】",
+        "price": 11569.0,
+        "listPrice": 15000.0,
+        "currency": "￥",
+        "stars": 4.25,
+        "reviews": 290,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0B81CYMNN",
+        "title": "キヤノン コンパクトフォトプリンター SELPHY CP1500 ピンク＋L判写真サイズ108枚入りセット",
+        "url": "https://www.amazon.co.jp/dp/B0B81CYMNN?language=ja",
+        "image": "https://m.media-amazon.com/images/I/31ZFtQvrVGL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": "Amazon.co.jp",
+        "price": 20618.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.32,
+        "reviews": 35,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0BBG2R1YK",
+        "title": "キヤノン Canon スマホ専用ミニフォトプリンター iNSPiC PV-223-WH 写真用 ホワイト フルカラー インク不要",
+        "url": "https://www.amazon.co.jp/dp/B0BBG2R1YK?language=ja",
+        "image": "https://m.media-amazon.com/images/I/511AsGBCRaL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": "日用品・雑貨のYKストア EC事業部 (適格請求書発行事業者)",
+        "price": 15051.0,
+        "listPrice": 16830.0,
+        "currency": "￥",
+        "stars": 4.33,
+        "reviews": 852,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B0B5ZZWG5X",
+        "title": "キヤノン コンパクトフォトプリンター SELPHY CP1500 ピンク 普通",
+        "url": "https://www.amazon.co.jp/dp/B0B5ZZWG5X?language=ja",
+        "image": "https://m.media-amazon.com/images/I/41Blua9eNoL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": "PENTACT JAPAN(土・日・祝休まず出荷 / インボイス登録店)",
+        "price": 16159.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.34,
+        "reviews": 2225,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      },
+      {
+        "asin": "B082TRPBGB",
+        "title": "Phomemo M02 モバイルプリンター サーマル フォト スマホ対応 ミニプリター ポータブル式 感熱 携帯写真 メモ 付箋 シール 203DPI Bluetooth接続 作業計画/写真/メモ/手帳/付箋/ワード/ウェブ用 在宅勤務 自宅学習 クリスマス プレゼント 小券印刷 多国言語対応APP 日本語取扱説明書",
+        "url": "https://www.amazon.co.jp/dp/B082TRPBGB?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61KTx7jMFLL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Phomemo",
+        "seller": "Amazon.co.jp",
+        "price": 4501.0,
+        "listPrice": 5999.0,
+        "currency": "￥",
+        "stars": 4.03,
+        "reviews": 1316,
+        "inStock": true,
+        "keyword": "フォトプリンター"
+      }
+    ],
+    "topRisers": [],
+    "topFallers": []
+  }
+}

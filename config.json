@@ -21,6 +21,61 @@
       "maxItemsPerKeyword": 100,
       "maxSearchPages": 5,
       "keywords": ["モニター 24インチ"]
+    },
+    "nail-printer": {
+      "name": "💅 自動美甲機（ネイルプリンター）",
+      "scheduled": false,
+      "domain": "https://www.amazon.co.jp",
+      "language": "ja",
+      "currency": "JPY",
+      "proxyCountry": "JP",
+      "maxItemsPerKeyword": 100,
+      "maxSearchPages": 5,
+      "keywords": ["ネイルプリンター"]
+    },
+    "uv-led-light": {
+      "name": "💡 UV/LED硬化燈",
+      "scheduled": false,
+      "domain": "https://www.amazon.co.jp",
+      "language": "ja",
+      "currency": "JPY",
+      "proxyCountry": "JP",
+      "maxItemsPerKeyword": 100,
+      "maxSearchPages": 5,
+      "keywords": ["UV LED ネイルライト"]
+    },
+    "nail-drill": {
+      "name": "🛠 電動打磨機",
+      "scheduled": false,
+      "domain": "https://www.amazon.co.jp",
+      "language": "ja",
+      "currency": "JPY",
+      "proxyCountry": "JP",
+      "maxItemsPerKeyword": 100,
+      "maxSearchPages": 5,
+      "keywords": ["業務用 ネイルマシン"]
+    },
+    "dust-collector": {
+      "name": "🌀 集塵機",
+      "scheduled": false,
+      "domain": "https://www.amazon.co.jp",
+      "language": "ja",
+      "currency": "JPY",
+      "proxyCountry": "JP",
+      "maxItemsPerKeyword": 100,
+      "maxSearchPages": 5,
+      "keywords": ["ネイル集塵機"]
+    },
+    "photo-printer": {
+      "name": "🖨 相片列印機",
+      "scheduled": false,
+      "domain": "https://www.amazon.co.jp",
+      "language": "ja",
+      "currency": "JPY",
+      "proxyCountry": "JP",
+      "maxItemsPerKeyword": 100,
+      "maxSearchPages": 5,
+      "keywords": ["フォトプリンター"]
     }
   }
 }

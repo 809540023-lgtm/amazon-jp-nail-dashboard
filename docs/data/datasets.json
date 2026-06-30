@@ -6,5 +6,25 @@
   {
     "id": "monitor-24inch",
     "name": "🖥 24吋螢幕"
+  },
+  {
+    "id": "nail-printer",
+    "name": "💅 自動美甲機（ネイルプリンター）"
+  },
+  {
+    "id": "uv-led-light",
+    "name": "💡 UV/LED硬化燈"
+  },
+  {
+    "id": "nail-drill",
+    "name": "🛠 電動打磨機"
+  },
+  {
+    "id": "dust-collector",
+    "name": "🌀 集塵機"
+  },
+  {
+    "id": "photo-printer",
+    "name": "🖨 相片列印機"
   }
 ]

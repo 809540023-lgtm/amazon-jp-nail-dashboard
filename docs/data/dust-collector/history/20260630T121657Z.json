@@ -1,0 +1,376 @@
+{
+  "runId": "20260630T121657Z",
+  "timestamp": "2026-06-30T12:16:57.303104+00:00",
+  "overall": {
+    "count": 100,
+    "avgPrice": 5431.0,
+    "medianPrice": 4539.5,
+    "minPrice": 553.0,
+    "maxPrice": 33000.0,
+    "avgRating": 3.8,
+    "totalReviews": 3936
+  },
+  "byKeyword": {
+    "ネイル集塵機": {
+      "count": 100,
+      "avgPrice": 5431.0,
+      "medianPrice": 4539.5,
+      "minPrice": 553.0,
+      "maxPrice": 33000.0,
+      "avgRating": 3.8,
+      "totalReviews": 3936
+    }
+  },
+  "topSellers": [
+    {
+      "seller": "DEWEL直販店",
+      "count": 8
+    },
+    {
+      "seller": "Xinmeishang",
+      "count": 8
+    },
+    {
+      "seller": "☆綺麗堂",
+      "count": 5
+    },
+    {
+      "seller": "良品会社【約一週間でお届け】",
+      "count": 4
+    },
+    {
+      "seller": "CGBE JP",
+      "count": 4
+    },
+    {
+      "seller": "Arrebol専門店",
+      "count": 3
+    },
+    {
+      "seller": "Amazon.co.jp",
+      "count": 3
+    },
+    {
+      "seller": "fleur shop",
+      "count": 3
+    },
+    {
+      "seller": "L'UGX",
+      "count": 3
+    },
+    {
+      "seller": "Elope.",
+      "count": 2
+    }
+  ],
+  "comparison": {
+    "hasPrevious": false,
+    "newCount": 100,
+    "droppedCount": 0,
+    "priceChangedCount": 0,
+    "newItems": [
+      {
+        "asin": "B0CXCNHBNW",
+        "title": "4500RPM ファン速度 液晶タッチスクリーン ネイルダストコレクター 大功率 ネイル用 集塵機 ネイルダストクリーナー 充電式 静音設計 80W 4500rpm回転数 パワフル 強力吸引 ネイルコレクター 卓上集塵機 ジェルネイル フィルター付き お手入れ簡単",
+        "url": "https://www.amazon.co.jp/dp/B0CXCNHBNW?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61Yv6koJCPL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "REENEW",
+        "seller": "Elope.",
+        "price": 5980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.01,
+        "reviews": 12,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0CDGMSFBB",
+        "title": "4 in 1 ネイル集塵機 ネイルダスト集塵機 ネイルダストコレクター ネイルマシン ネイルダスト対策 ネイルドリル ネイルマシーン 80W AC100-240V 4500rpm回転数 マット付き 手首が保護でき 6個ビット 自宅サロン用 回転速度無段階調整可能 フィルター再利用可能 クリーナー サロン強力吸収 (4 in 1)",
+        "url": "https://www.amazon.co.jp/dp/B0CDGMSFBB?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71STfPXF5-L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Biutee",
+        "seller": "DEWEL直販店",
+        "price": 6999.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.28,
+        "reviews": 6,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0CWNTH2V2",
+        "title": "ネイル 集塵機 ネイルダスト クリーナー 人気YouTuber監修 RENAGE ネイルオフ 卓上集塵機 ネイルマシン ジェルネイル セルフネイル 4600rpm フィルター付き 強力吸引 簡単清掃 ネイルコレクター(ブラック)",
+        "url": "https://www.amazon.co.jp/dp/B0CWNTH2V2?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61e7z002FPL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RENAGE",
+        "seller": "Merry-life",
+        "price": 3980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.27,
+        "reviews": 700,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0C2BZ781V",
+        "title": "ミニット ネイルダストコレクター 集塵機 ネイルダストクリーナー セルフネイル ジェルネイル ネイルオフ ネイルケア 強力吸引 80W 4500rpm回転数 ネイルマシン フィルター付き ダストバッグ不要 12ヶ月保証付 (ピンク)",
+        "url": "https://www.amazon.co.jp/dp/B0C2BZ781V?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61msEIJF0pL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Ｍｉｎｕｔｅ　Ｎａｉｌ",
+        "seller": "Xinmeishang",
+        "price": 2980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.08,
+        "reviews": 81,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B09TGPZ21W",
+        "title": "ネイルダストコレクター ネイル集塵機 ホワイト プラスチック",
+        "url": "https://www.amazon.co.jp/dp/B09TGPZ21W?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51S9fNa7YKL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "ブランド: kireido",
+        "seller": "BEEYU",
+        "price": 2780.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.8,
+        "reviews": 39,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0CWNW9VRV",
+        "title": "ネイル 集塵機 ネイルダスト クリーナー 人気YouTuber監修 RENAGE ネイルオフ 卓上集塵機 ネイルマシン ジェルネイル セルフネイル 4600rpm フィルター付き 強力吸引 簡単清掃 ネイルコレクター(ホワイト)",
+        "url": "https://www.amazon.co.jp/dp/B0CWNW9VRV?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61lCWmE9fpL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RENAGE",
+        "seller": "Merry-life",
+        "price": 3980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.27,
+        "reviews": 700,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0B4WLKLCG",
+        "title": "ネイル 集塵機 ネイルダストコレクター 静音 ネイルダストクリーナー 使用簡単 強力吸引 ジェルネイルオフ ネイルオフ セルフネイル ネイルケア ネイルマシーン ネイルマシン ジェルネイル 初心者 プロ ジェル ネイルダスト対策 吸い込む ギフト (ピンク)",
+        "url": "https://www.amazon.co.jp/dp/B0B4WLKLCG?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61hSBxuiPPL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Petitor",
+        "seller": "☆綺麗堂",
+        "price": 2980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 1.0,
+        "reviews": 1,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0CSSMBSR1",
+        "title": "5 in 1　ネイルダスト集塵機 ネイルマシン ネイルライト　80W4500rpm回転数 6個ビット 39個のLEDライトビーズ ネイルダストコレクター ネイルドリル ネイルドライヤー　サロン強力吸収 ネイル用電灯付き マット付き 手首が保護でき フィルター再利用可能",
+        "url": "https://www.amazon.co.jp/dp/B0CSSMBSR1?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61o9Lgp0c7L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Biutee",
+        "seller": "DEWEL直販店",
+        "price": 9570.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.03,
+        "reviews": 8,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B09VT15QRD",
+        "title": "TopSeller 集じん機 集塵機 60W 強力 小型 2 in 1 卓上集塵機 ネイルダスト コレクター LEDライト付き 清掃簡単 フィルター再利用可能 ダストバッグ不要 技工用 サロンネイルケア用",
+        "url": "https://www.amazon.co.jp/dp/B09VT15QRD?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51tT+FIDj2L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ブランド: TopSeller歯科",
+        "seller": "良品会社【約一週間でお届け】",
+        "price": 4600.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 2.92,
+        "reviews": 21,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0D2C6Q4PM",
+        "title": "【ARREBOL】ネイル 集塵機 切り替えフィルター ネイルダストコレクター ネイルダストクリーナー 切り替えフィルター ネイルケア 初心者 プロ ジェル ネイルダスト対策 吸い込む ギフト (フィルター)",
+        "url": "https://www.amazon.co.jp/dp/B0D2C6Q4PM?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61mxwjSCsvL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ARREBOL",
+        "seller": "Arrebol専門店",
+        "price": 1200.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0GY4C3LLV",
+        "title": "ネイル集塵機 ネイルダストコレクター usb ミニット ネイルダストコレクター 強力吸引 卓上 高性能ファン 簡単清掃 ネイル用品 女性初心者向け",
+        "url": "https://www.amazon.co.jp/dp/B0GY4C3LLV?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51J8vO7eNRL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "AuraLife Harmonymifa",
+        "seller": "安心d雑貨屋",
+        "price": 2198.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0DD1XT3YB",
+        "title": "ネイル集塵機、60WハイパワーABSネイルダスト吸引、4500RPMブラシレスモーター正確な濾過ネイル掃除機、放熱穴付き家庭用ネイルサロン用 (米国プラグ)",
+        "url": "https://www.amazon.co.jp/dp/B0DD1XT3YB?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61p8D6WwMZL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ブランド: gernie",
+        "seller": "Depisuta-JP",
+        "price": 12031.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0FJQXZZ7P",
+        "title": "LIARTY ネイル 集塵機 USB充電式 折りたたみネイルダスト集塵機、3300rpmの高速回転、コンパクトサイズで多用途 集塵機 プラモデル、ネイルダストを簡単吸引",
+        "url": "https://www.amazon.co.jp/dp/B0FJQXZZ7P?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51sTOll213L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "LIARTY",
+        "seller": "LeonChan",
+        "price": 2300.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.8,
+        "reviews": 11,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0CSDBT568",
+        "title": "CGBE 集塵機 ネイル 120W ネイルダスト集塵機 ネイル集塵機 ジェルネイル 強力吸引 12000rpm回転数 2枚のフィルターとブラシ付き ダストバッグ不要 清掃簡単 卓上集塵機 (白)",
+        "url": "https://www.amazon.co.jp/dp/B0CSDBT568?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61sVdtzwA5L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "CGBE",
+        "seller": "CGBE JP",
+        "price": 9080.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.41,
+        "reviews": 187,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0G135SBWG",
+        "title": "ネイル集塵機 エルエンスタジオ ネイルダストコレクター セルフネイル ジェルネイル ネイルオフ ネイルケア 強力吸引 80W強力卓上集塵機 風量45段階調整 ダストクリーナー ダストバッグ不要 お手入れ簡単 安全保護機能 ネイルサロンやホームに最適",
+        "url": "https://www.amazon.co.jp/dp/B0G135SBWG?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61JpxMHPlhL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ブランド: エルエンスタジオ",
+        "seller": "LN.Studio-JP",
+        "price": 3799.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.35,
+        "reviews": 35,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0GTM1T6KZ",
+        "title": "ミニット ネイルドライヤー ネイルダストコレクター ネイルダストクリーナー 集塵機 ネイル セルフネイル ジェルネイル ネイルオフ ネイルケア 強力吸引 80W 4500rpm回転数 ネイルマシーン ネイルマシン フィルター付き ダストバッグ不要 ネイルドライヤー ネイル集塵機 12ヶ月保証付 (ホワイト)",
+        "url": "https://www.amazon.co.jp/dp/B0GTM1T6KZ?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61msEIJF0pL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Ｍｉｎｕｔｅ　Ｎａｉｌ",
+        "seller": "Xinmeishang",
+        "price": 2980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.08,
+        "reviews": 81,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0F5WJ6X14",
+        "title": "【超強吸力5000rpm】集塵機 ネイルダストクリーナー 卓上集塵機 ネイルダストコレクター 粉塵 レジン フィルター付き 静音設計 強力吸引 清掃簡単 ネイルケアセット ネイルマシン ネイルオフ ネイルアートケア 自宅サロン用",
+        "url": "https://www.amazon.co.jp/dp/B0F5WJ6X14?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61cfxCxUj8L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Loesoko",
+        "seller": "SAZST",
+        "price": 2980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.47,
+        "reviews": 58,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0DDH6QRHR",
+        "title": "タービンブラシレス ネイルダストコレクター 120W 大功率 ネイルダストコレクター ネイルダストクリーナー 集塵機 ネイル セルフネイル ジェルネイル ネイルオフ ネイルケア 強力吸引 120W 遠心フアンモ一タ一 12000rpm回転数 ネイルマシーン ネイルマシン フィルター2枚付き ダストバッグ不要 清掃簡単 ネイル集塵機",
+        "url": "https://www.amazon.co.jp/dp/B0DDH6QRHR?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61hhWybJPTL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "REENEW",
+        "seller": "Elope.",
+        "price": 7980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 5.0,
+        "reviews": 6,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0B39RH7YX",
+        "title": "ARREBOL 80W ネイルダストコレクター ネイルダストクリーナー 集塵機 ネイル セルフネイル ジェルネイル ネイルオフ ネイルケア 強力吸引 80W 4500rpm回転数 ネイルマシーン ネイルマシン フィルター２枚 付き白 日本語取扱説明書付き ダストバッグ不要 清掃簡単 ネイル集塵機 (ホワイト)",
+        "url": "https://www.amazon.co.jp/dp/B0B39RH7YX?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61z7yxFQ1hL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ARREBOL",
+        "seller": "Arrebol専門店",
+        "price": 2980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.06,
+        "reviews": 152,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      },
+      {
+        "asin": "B0F5HG3TXR",
+        "title": "ARREBOL（ アレボル）ネイル集塵機 80W ネイルダストコレクター 集塵機 ネイル セルフネイル ジェルネイル ネイルオフ ネイルケア 吸引力を無段階調節機能 0-4500rpm吸引力 100％真空効果 低騒音 白 日本語取扱説明書付き",
+        "url": "https://www.amazon.co.jp/dp/B0F5HG3TXR?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71WKoRYOLuL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ARREBOL",
+        "seller": "Arrebol専門店",
+        "price": 3020.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.31,
+        "reviews": 24,
+        "inStock": true,
+        "keyword": "ネイル集塵機"
+      }
+    ],
+    "topRisers": [],
+    "topFallers": []
+  }
+}

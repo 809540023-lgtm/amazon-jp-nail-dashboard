@@ -1,0 +1,376 @@
+{
+  "runId": "20260630T121518Z",
+  "timestamp": "2026-06-30T12:15:18.618798+00:00",
+  "overall": {
+    "count": 100,
+    "avgPrice": 4368.3,
+    "medianPrice": 3970.0,
+    "minPrice": 582.0,
+    "maxPrice": 16800.0,
+    "avgRating": 4.02,
+    "totalReviews": 20540
+  },
+  "byKeyword": {
+    "業務用 ネイルマシン": {
+      "count": 100,
+      "avgPrice": 4368.3,
+      "medianPrice": 3970.0,
+      "minPrice": 582.0,
+      "maxPrice": 16800.0,
+      "avgRating": 4.02,
+      "totalReviews": 20540
+    }
+  },
+  "topSellers": [
+    {
+      "seller": "SIMPS by WANSTE  『ペット・生活雑貨・ベビー』など豊富なジャンルを扱っているお店",
+      "count": 19
+    },
+    {
+      "seller": "Dawnlord",
+      "count": 8
+    },
+    {
+      "seller": "Merry-life",
+      "count": 6
+    },
+    {
+      "seller": "NatuLaBieute",
+      "count": 5
+    },
+    {
+      "seller": "PeLife  プェーライフ直営店",
+      "count": 5
+    },
+    {
+      "seller": "L'UGX",
+      "count": 4
+    },
+    {
+      "seller": "CGBE JP",
+      "count": 3
+    },
+    {
+      "seller": "DEWEL直販店",
+      "count": 3
+    },
+    {
+      "seller": "Arrebol専門店",
+      "count": 3
+    },
+    {
+      "seller": "Madenia-JP",
+      "count": 2
+    }
+  ],
+  "comparison": {
+    "hasPrevious": false,
+    "newCount": 100,
+    "droppedCount": 0,
+    "priceChangedCount": 0,
+    "newItems": [
+      {
+        "asin": "B0D59Q4XYS",
+        "title": "【ネイリスト推薦】 ネイルマシン ジェルネイル オフ 13点セット 電動ネイルマシン リムーバー ビット ネイルケア 爪磨き 甘皮処理 セルフ 最大25000rpm 正逆回転 無段階調速 USB給電 セルフオフ サロン プロ仕様 日本語取扱書付き (グレー)",
+        "url": "https://www.amazon.co.jp/dp/B0D59Q4XYS?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61f9aU5Fw4L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "VRLINA",
+        "seller": "WENXIN66",
+        "price": 2451.0,
+        "listPrice": 3680.0,
+        "currency": "￥",
+        "stars": 4.2,
+        "reviews": 496,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0FGJWNV1J",
+        "title": "【現役1級ネイリスト監修】 ネイルマシン プロ用 【潤磨】 ネイルオフマシーン 回転数0-45000 ネイルマシーン 「高回転でも振動が少ない！利便性も兼ね備えたプロ仕様」 (ホワイト)",
+        "url": "https://www.amazon.co.jp/dp/B0FGJWNV1J?language=ja",
+        "image": "https://m.media-amazon.com/images/I/713ZC09GxTL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Dawnlord",
+        "seller": "Dawnlord",
+        "price": 4980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.52,
+        "reviews": 69,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0G2SG1DN7",
+        "title": "【１級ネイリスト監修】 ネイルマシン 「SalonProONEｘShine（シャイン）」おうちでサロン仕上げｘ最大45,000回転ｘUSB充電式ｘ6種のビット付き (ピンク)",
+        "url": "https://www.amazon.co.jp/dp/B0G2SG1DN7?language=ja",
+        "image": "https://m.media-amazon.com/images/I/719JtWE-CUL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RIMA RUHE",
+        "seller": "SIMPS by WANSTE  『ペット・生活雑貨・ベビー』など豊富なジャンルを扱っているお店",
+        "price": 3680.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.19,
+        "reviews": 32,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0C9GS5CST",
+        "title": "L'UGX 電動ネイルマシン 30000RPM プロ ネイルドリル 研磨 爪磨き ネイルマシーン 自宅サロン用 低騒音 低振動 8個のビット (ホワイト)",
+        "url": "https://www.amazon.co.jp/dp/B0C9GS5CST?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71uYKEHkBYL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "L'UGX",
+        "seller": "L'UGX",
+        "price": 15880.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.24,
+        "reviews": 196,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0GF7X9WT1",
+        "title": "L'UGX ネイルマシン 30000RPM, ネイルオフマシーン 電動ネイルマシン プロ ネイルドリル 甘皮処理 電動 ネイルマシーン 自宅サロン用 低騒音 低振動 (ピンク)",
+        "url": "https://www.amazon.co.jp/dp/B0GF7X9WT1?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71CojzHdQ6L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "L'UGX",
+        "seller": "L'UGX",
+        "price": 14800.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.57,
+        "reviews": 131,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0FGJQXMNS",
+        "title": "【現役1級ネイリスト監修】 ネイルマシン 電動 ネイルオフマシーン 初心者用 2段階スピード調節 「MAX20000rpm回転/コードレスで持ち運びしやすいサイズ」",
+        "url": "https://www.amazon.co.jp/dp/B0FGJQXMNS?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61bT49jf-lL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "knick.knack",
+        "seller": "knick.knack",
+        "price": 1980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.74,
+        "reviews": 38,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0CJY5522W",
+        "title": "RENAGE ネイリストYoutuberが監修 ネイルマシン ジェルネイル オフ 電動ネイルマシン リムーバー ビット ネイルケア 爪磨き 甘皮処理 セルフ 正逆回転 USB給電 セルフオフ サロン プロ仕様 グレー",
+        "url": "https://www.amazon.co.jp/dp/B0CJY5522W?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61FTDSMn61L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RENAGE",
+        "seller": "Merry-life",
+        "price": 2980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.37,
+        "reviews": 3748,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0G2SJCY5C",
+        "title": "【1級ネイリスト監修】 ネイルマシン 「SalonProONE（サロンプロワン）」おうちでサロン仕上げｘ最大45,000回転ｘUSB充電式ｘ6種のビット付き",
+        "url": "https://www.amazon.co.jp/dp/B0G2SJCY5C?language=ja",
+        "image": "https://m.media-amazon.com/images/I/712oM927qSL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RIMA RUHE",
+        "seller": "SIMPS by WANSTE  『ペット・生活雑貨・ベビー』など豊富なジャンルを扱っているお店",
+        "price": 3980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.51,
+        "reviews": 30,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0CJY51MWZ",
+        "title": "RENAGE ネイリストYoutuberが監修 ネイルマシン ジェルネイル オフ 電動ネイルマシン リムーバー ビット ネイルケア 爪磨き 甘皮処理 セルフ 正逆回転 USB給電 セルフオフ サロン プロ仕様 ブラック",
+        "url": "https://www.amazon.co.jp/dp/B0CJY51MWZ?language=ja",
+        "image": "https://m.media-amazon.com/images/I/616alampCoL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RENAGE",
+        "seller": "Merry-life",
+        "price": 2980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.37,
+        "reviews": 3748,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0GJSBCZPX",
+        "title": "【1級ネイリスト監修】 ネイルマシン 「NEXNAIL Pro（ネックスネイル プロ）」おうちでサロン仕上げｘ最大45,000回転ｘUSB充電式ｘ6種のビット付き",
+        "url": "https://www.amazon.co.jp/dp/B0GJSBCZPX?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71lSemIstFL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "NatuLaBieute",
+        "seller": "NatuLaBieute",
+        "price": 3980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.0,
+        "reviews": 1,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0G1BXY633",
+        "title": "充電式ネイルマシン 電動ネイルマシン プロ用 エルエンスタジオ 携帯用ネイルマシーン 充電式ネイルドリル 0-45000RPM 45段階スピード調節可能 正逆回転 一時止め ネイルビット6個付 ジェルネイル研磨 爪やすり 爪磨き マニキュア対応",
+        "url": "https://www.amazon.co.jp/dp/B0G1BXY633?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61NNtuWTiPL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "エルエンスタジオ",
+        "seller": "LN.Studio-JP",
+        "price": 4599.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.63,
+        "reviews": 34,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0FT37TP7M",
+        "title": "ネイルマシン電動ネイルマシン 電動ネイルケア LEDデジタル表示搭載 爪磨き 爪やすり コードレス USB給電 12ヘッドセット 9段速度調整 マニキュア対応 ネイルケア 爪磨き 甘皮処理 正逆高速回転 角質除去 手足兼用 低騒音 セルフオフ コンパク ト持ち運びに便利 自宅用 サロン用 プロ用 初心者 ネイルマシーン 日本語取扱説明書付き(むらさき)",
+        "url": "https://www.amazon.co.jp/dp/B0FT37TP7M?language=ja",
+        "image": "https://m.media-amazon.com/images/I/714HZyQf3yL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Breosic",
+        "seller": "guangzhouyingqianmaoyiyouxiangongsi",
+        "price": 1980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.25,
+        "reviews": 118,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0CJY2668M",
+        "title": "RENAGE ネイリストYoutuberが監修 ネイルマシン ジェルネイル オフ 電動ネイルマシン リムーバー ビット ネイルケア 爪磨き 甘皮処理 セルフ 正逆回転 USB給電 セルフオフ サロン プロ仕様 ローズゴールド",
+        "url": "https://www.amazon.co.jp/dp/B0CJY2668M?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61FTDSMn61L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RENAGE",
+        "seller": "Merry-life",
+        "price": 2980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.37,
+        "reviews": 3748,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0GD75N2ZQ",
+        "title": "【1級ネイリスト監修】 ネイルマシン 「SalonTouch（サロンタッチ）」おうちでサロン仕上げｘ最大45,000回転ｘUSB充電式ｘ6種のビット付き (ブラック)",
+        "url": "https://www.amazon.co.jp/dp/B0GD75N2ZQ?language=ja",
+        "image": "https://m.media-amazon.com/images/I/714G5TzNgPL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RIMA RUHE",
+        "seller": "SIMPS by WANSTE  『ペット・生活雑貨・ベビー』など豊富なジャンルを扱っているお店",
+        "price": 3980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.39,
+        "reviews": 27,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0FYNJBJ9M",
+        "title": "【現役１級ネイリスト監修】 ネイルマシン プロ仕様 正逆回転切替機能『回転数0-45000rpm』 自宅サロン用卓上タイプ",
+        "url": "https://www.amazon.co.jp/dp/B0FYNJBJ9M?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61j1LrGdCLL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Dawnlord",
+        "seller": "Dawnlord",
+        "price": 4890.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.05,
+        "reviews": 42,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0GFDR19L8",
+        "title": "L'UGX ネイルマシン 30000RPM, ネイルオフマシーン 電動ネイルマシン プロ ネイルドリル 甘皮処理 電動 ネイルマシーン 自宅サロン用 低騒音 低振動 (ホワイト)",
+        "url": "https://www.amazon.co.jp/dp/B0GFDR19L8?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71C5pI2oiuL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "L'UGX",
+        "seller": "L'UGX",
+        "price": 14800.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.57,
+        "reviews": 131,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0FGJXWZNN",
+        "title": "【現役1級ネイリスト監修】 ネイルマシン プロ用 【潤磨】 ネイルオフマシーン 回転数0-45000 ネイルマシーン 「高回転でも振動が少ない！利便性も兼ね備えたプロ仕様」 (ブラック)",
+        "url": "https://www.amazon.co.jp/dp/B0FGJXWZNN?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71D2x7lIckL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Dawnlord",
+        "seller": "Dawnlord",
+        "price": 4890.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.52,
+        "reviews": 69,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0GFW92SGN",
+        "title": "【Youtuberが監修 】ネイルマシン 爪磨き電動 ネイルライト ネイルマシーン 甘皮処理 多用途 35段&無段階調速 正逆回転 USB給電 超静音設計 65g超軽量設計セルフネイル 12種類のプロフェッショナルビット&36個のサンディングバンド",
+        "url": "https://www.amazon.co.jp/dp/B0GFW92SGN?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71rNhp40xcL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "SEMOTU",
+        "seller": "JXN-JP",
+        "price": 2580.0,
+        "listPrice": 4280.0,
+        "currency": "￥",
+        "stars": 4.68,
+        "reviews": 140,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0GLMT6KS6",
+        "title": "NailfyII ネイルマシン コードレス 電動 ジェルネイルオフ ネイルケア 充電式 ビット12種類 甘皮処理 ネイルドリル 爪ヤスリ 爪磨き ネルフィー 甘皮ケア オフ対応 セルフネイル向け (マットブラック)",
+        "url": "https://www.amazon.co.jp/dp/B0GLMT6KS6?language=ja",
+        "image": "https://m.media-amazon.com/images/I/81EBT7GnSAL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Nailfy",
+        "seller": "むむてっくぷろだくと(全品保証付き・インボイス対応企業)",
+        "price": 2180.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.15,
+        "reviews": 15,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      },
+      {
+        "asin": "B0C89XYS8V",
+        "title": "Madenia 充電式ネイルマシン 電動ネイルマシン プロ用 ビット付け ネイルマシーン アクリルネイル 35000RPM 高速回転 正逆回転 無階段変速 一時止め プロネイルマシン ネイルケア 初心者可 ネイルサロン 自宅用 ネイルビット＆サンディングバンド付け ピンク",
+        "url": "https://www.amazon.co.jp/dp/B0C89XYS8V?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71FNICMniPL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Madenia",
+        "seller": "Madenia-JP",
+        "price": 5880.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.26,
+        "reviews": 90,
+        "inStock": true,
+        "keyword": "業務用 ネイルマシン"
+      }
+    ],
+    "topRisers": [],
+    "topFallers": []
+  }
+}

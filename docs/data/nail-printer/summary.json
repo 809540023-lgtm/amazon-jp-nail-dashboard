@@ -1,0 +1,376 @@
+{
+  "runId": "20260630T115344Z",
+  "timestamp": "2026-06-30T11:53:44.474672+00:00",
+  "overall": {
+    "count": 100,
+    "avgPrice": 66031.2,
+    "medianPrice": 14988.0,
+    "minPrice": 390.0,
+    "maxPrice": 389999.0,
+    "avgRating": 4.02,
+    "totalReviews": 24405
+  },
+  "byKeyword": {
+    "ネイルプリンター": {
+      "count": 100,
+      "avgPrice": 66031.2,
+      "medianPrice": 14988.0,
+      "minPrice": 390.0,
+      "maxPrice": 389999.0,
+      "avgRating": 4.02,
+      "totalReviews": 24405
+    }
+  },
+  "topSellers": [
+    {
+      "seller": "shanxileilinshangmaoyouxiangongsi",
+      "count": 7
+    },
+    {
+      "seller": "JIANGYONG SHOP(品牌已注册，跟卖下测试单0计划投诉）",
+      "count": 4
+    },
+    {
+      "seller": "FSDDT",
+      "count": 3
+    },
+    {
+      "seller": "落莫商業貿易",
+      "count": 3
+    },
+    {
+      "seller": "HSSHZZDMC-配達日（3～7日）",
+      "count": 3
+    },
+    {
+      "seller": "WJW【直営店-JP】",
+      "count": 3
+    },
+    {
+      "seller": "JAINLISHOPP",
+      "count": 3
+    },
+    {
+      "seller": "FDHREGDFGVSHNFGDB",
+      "count": 3
+    },
+    {
+      "seller": "PREMONAオンライン正規店",
+      "count": 2
+    },
+    {
+      "seller": "Dealpe",
+      "count": 2
+    }
+  ],
+  "comparison": {
+    "hasPrevious": false,
+    "newCount": 100,
+    "droppedCount": 0,
+    "priceChangedCount": 0,
+    "newItems": [
+      {
+        "asin": "B0H6TZHPYX",
+        "title": "ネイルアートプリンターマシン、デザインギャラリー付きポータブル自動ネイル認識DIYマニキュアデバイス、家庭用2400 DPIスマートネイルスタンパー、160x100x139mm",
+        "url": "https://www.amazon.co.jp/dp/B0H6TZHPYX?language=ja",
+        "image": "https://m.media-amazon.com/images/I/617CmCIXrdL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ブランド: ノーブランド品",
+        "seller": "FSDDT",
+        "price": 144265.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0H6TPRJ4Q",
+        "title": "自動ネイルアートマシン プロフェッショナル3Dネイルプリンター爪用ミニプリンター 30秒で完了 多機能 1000枚以上のネイル写真 住宅用 業務用 (ピンク)",
+        "url": "https://www.amazon.co.jp/dp/B0H6TPRJ4Q?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61aqt8SqRuL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "TIMDU",
+        "seller": "落莫商業貿易",
+        "price": 119990.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0DFWWJX1W",
+        "title": "ネイルアートパターンプリンター、ネイル印刷機,家庭用ネイルアートプリンター | パーティー、集まり、 デート、仕事、結婚式、旅行用の安定した底部吸引ネイルスタンピングマシン",
+        "url": "https://www.amazon.co.jp/dp/B0DFWWJX1W?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71pL+v-4H+L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ノーブランド品",
+        "seller": "cagelgculg",
+        "price": 2864.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B079Z43CGR",
+        "title": "iro gel (イロジェル)UV/LED両対応 ハイパワーライト付き ジェルネイル スターターキット irogel30色入り チップ型LEDライト 自動感知センサー ローヒートモード搭載",
+        "url": "https://www.amazon.co.jp/dp/B079Z43CGR?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61BVcpvT5RL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "iro gel",
+        "seller": "ネイルタウン [NAIL TOWN]適格請求書発行事業者",
+        "price": 14850.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 4.17,
+        "reviews": 97,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0H1L7BV59",
+        "title": "WJW ネイルプリンター WiFi対応 3D自動ネイルアートマシン 4800dpi高精細 タッチスクリーン搭載 DIYネイルデザイン対応 サロン/自宅用 ポータブルネイル印刷機 本体",
+        "url": "https://www.amazon.co.jp/dp/B0H1L7BV59?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71aqOLozj3L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "WJW",
+        "seller": "WJW-JP「メーカー直営店」",
+        "price": 169888.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0G4FWB3R5",
+        "title": "【全自動認識機能搭載】O'2NAILS 移動式ネイルプリンター V11 | 自宅でプロ級ネイルアートが簡単に楽しめる | 爪サイズ自動認識 & WiFi接続 | インク節約で約1000枚印刷可能なスマート美甲機",
+        "url": "https://www.amazon.co.jp/dp/B0G4FWB3R5?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71UzZD2+FdL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "OLMMT",
+        "seller": "HSSHZZDMC-配達日（3～7日）",
+        "price": 168555.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0H6V26TZQ",
+        "title": "空冷式 450W UVスクリーン印刷 UV硬化ランプセット UVプリンター 空冷式 LED硬化乾燥ライト ハイパワー(1 led with box)",
+        "url": "https://www.amazon.co.jp/dp/B0H6V26TZQ?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51vLg8rY4KL._AC_SX342_SY445_QL70_ML2_.jpg",
+        "brand": "XWJHQAR",
+        "seller": "shanxileilinshangmaoyouxiangongsi",
+        "price": 147692.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0FSCHHVNK",
+        "title": "NASSIA ネイルプリントステンシル ネイルスタンピングプレート 4枚セット 心 花 星 レース クリスマスデザイン",
+        "url": "https://www.amazon.co.jp/dp/B0FSCHHVNK?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71TU+zhwXUL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "NASSIA",
+        "seller": "KATENAX",
+        "price": 1380.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.0,
+        "reviews": 1,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0FGJXWZNN",
+        "title": "【現役1級ネイリスト監修】 ネイルマシン プロ用 【潤磨】 ネイルオフマシーン 回転数0-45000 ネイルマシーン 「高回転でも振動が少ない！利便性も兼ね備えたプロ仕様」 (ブラック)",
+        "url": "https://www.amazon.co.jp/dp/B0FGJXWZNN?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71D2x7lIckL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Dawnlord",
+        "seller": "Dawnlord",
+        "price": 4890.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.52,
+        "reviews": 69,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B07KQPZHF8",
+        "title": "コイズミ デジタルネイルプリンター プリネイル ピンク KNP-N800/P",
+        "url": "https://www.amazon.co.jp/dp/B07KQPZHF8?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61GU2YIFlPL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "コイズミ(Koizumi)",
+        "seller": "EMZEQ",
+        "price": 40980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.84,
+        "reviews": 201,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0DQNK5BJ4",
+        "title": "ネイルアート オリジナル ネイル転写シート ネイルシール 日本製 透明タイプ インクジェットプリンタ専用 4738",
+        "url": "https://www.amazon.co.jp/dp/B0DQNK5BJ4?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71bSuceWfcL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ノーブランド品",
+        "seller": "Levarage",
+        "price": 443.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.03,
+        "reviews": 12,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0H4GH7FLX",
+        "title": "Amecke 木製サイドテーブル キャスター搭載 2 段収納ラック 移動式デスク 配膳台 エステ・ネイルワゴン プリンター台 省スペース 家庭・店舗兼用多用途テーブル (ブラウン)",
+        "url": "https://www.amazon.co.jp/dp/B0H4GH7FLX?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51a3fXOe08L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Amecke",
+        "seller": "Amecke-JP専門店",
+        "price": 10399.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B07KQRHW6S",
+        "title": "コイズミ(Koizumi) デジタルネイルプリンター プリネイル専用 インクカートリッジ KNP-A011",
+        "url": "https://www.amazon.co.jp/dp/B07KQRHW6S?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71D8TzEvybL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "コイズミ(Koizumi)",
+        "seller": null,
+        "price": null,
+        "listPrice": null,
+        "currency": null,
+        "stars": 4.39,
+        "reviews": 126,
+        "inStock": false,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0CSJ5QT2Y",
+        "title": "ネイルアートパターンプリンター、プロフェッショナルネイルアートDIYパターン印刷機スタンパーネイルプリンターマニキュアツール、ステンレススチールプリントテンプレートネイルアートスタンピングキット (メインマシン1台 + 7 個 印刷油 + ステンレススチールプリントテンプレート6枚 + ユーザーマニュアル1冊)",
+        "url": "https://www.amazon.co.jp/dp/B0CSJ5QT2Y?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61sJt3GSTKL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Hamosky",
+        "seller": "Hamosky-JP",
+        "price": 2658.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B07FYZ4F46",
+        "title": "キヤノン オリジナルネイルプリントシール NL-101",
+        "url": "https://www.amazon.co.jp/dp/B07FYZ4F46?language=ja",
+        "image": "https://m.media-amazon.com/images/I/6106PVRuuCL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "キヤノン",
+        "seller": "LaRaMa-Ze/ララマーゼ",
+        "price": 390.0,
+        "listPrice": 650.0,
+        "currency": "￥",
+        "stars": 2.72,
+        "reviews": 22,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0756Z5BPN",
+        "title": "タカラトミー スマートフォン用プリンター プリントス SAKURA(桜) チェキフィルム使用 TPJ-03SA",
+        "url": "https://www.amazon.co.jp/dp/B0756Z5BPN?language=ja",
+        "image": "https://m.media-amazon.com/images/I/719L2g4j-QL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "TOMY",
+        "seller": "ワンダー×ワンダー",
+        "price": 1750.0,
+        "listPrice": 1900.0,
+        "currency": "￥",
+        "stars": 3.63,
+        "reviews": 772,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B08X685G4L",
+        "title": "Madenia ネイルマシン ネイルマシーン ネイルマシーン 電動ネイルマシン 電動ネイルマシン プロ 電動ネイルケア タッチパネル搭載 液晶画面 35000RPM高速回転 スピード調節可能 多種ビット付 サンディングバンド 低振動 低騒音 高散熱 初心者 家庭 サロン プロに適用 パールピンク",
+        "url": "https://www.amazon.co.jp/dp/B08X685G4L?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71j8TwQ57tL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Madenia",
+        "seller": "Madenia-JP",
+        "price": 7980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.98,
+        "reviews": 2152,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B08KHM9MY3",
+        "title": "タカラトミー ネイルプリンター Codecure コデキュア ネイルプリンター アプリ不要 15秒プリント 120デザイン収録 ネイルアレンジBOOK付属 143048",
+        "url": "https://www.amazon.co.jp/dp/B08KHM9MY3?language=ja",
+        "image": "https://m.media-amazon.com/images/I/513nje4VOLL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "ブランド: TOMY",
+        "seller": null,
+        "price": null,
+        "listPrice": null,
+        "currency": null,
+        "stars": 4.09,
+        "reviews": 107,
+        "inStock": false,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0H6X4DPZW",
+        "title": "500W LED ポータブル UV コロイド硬化ランプ プリントヘッド インクジェット フォトプリンター 硬化 365nm 395nm 405nm UV LED ランプ 3D プリンター用 ハイパワー(405nm)",
+        "url": "https://www.amazon.co.jp/dp/B0H6X4DPZW?language=ja",
+        "image": "https://m.media-amazon.com/images/I/617QeFebLBL._AC_SX342_SY445_QL70_ML2_.jpg",
+        "brand": "XWJHQAR",
+        "seller": "shanxileilinshangmaoyouxiangongsi",
+        "price": 17205.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      },
+      {
+        "asin": "B0DKTWJSWB",
+        "title": "透明ネイルスタンパー 3個セット マニキュアスタンピングツール 四角形シール付き Diyネイルアート用 自宅で簡単ネイルデザイン",
+        "url": "https://www.amazon.co.jp/dp/B0DKTWJSWB?language=ja",
+        "image": "https://m.media-amazon.com/images/I/51dMXZBgG4L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Healeved",
+        "seller": "Accompany JY",
+        "price": 1549.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "ネイルプリンター"
+      }
+    ],
+    "topRisers": [],
+    "topFallers": []
+  }
+}

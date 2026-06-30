@@ -43,6 +43,23 @@ def _to_number(value: Any) -> float | None:
     return None
 
 
+def _rating(raw: dict) -> float | None:
+    """真實平均評分。
+
+    junglee/amazon-crawler 的 `stars` 欄位在搜尋結果頁不可靠（常整排回 5），
+    但 `starsBreakdown`（各星級佔比）是準的，用它算加權平均才對。
+    沒有 breakdown 時才退回 `stars`。
+    """
+    bd = raw.get("starsBreakdown")
+    if isinstance(bd, dict):
+        weights = {"5star": 5, "4star": 4, "3star": 3, "2star": 2, "1star": 1}
+        total = sum(_to_number(bd.get(k)) or 0 for k in weights)
+        if total > 0:
+            score = sum(w * (_to_number(bd.get(k)) or 0) for k, w in weights.items())
+            return round(score / total, 2)
+    return _to_number(raw.get("stars") or raw.get("rating"))
+
+
 def normalize(raw: dict, keyword: str) -> dict:
     """把單筆 Apify 結果正規化成儀表板要用的扁平結構。"""
     price = _to_number(raw.get("price"))
@@ -57,7 +74,7 @@ def normalize(raw: dict, keyword: str) -> dict:
         "price": price,
         "listPrice": list_price,
         "currency": raw.get("currency") or (raw.get("price") or {}).get("currency") if isinstance(raw.get("price"), dict) else raw.get("currency"),
-        "stars": _to_number(raw.get("stars") or raw.get("rating")),
+        "stars": _rating(raw),
         "reviews": int(_to_number(raw.get("reviewsCount") or raw.get("reviews")) or 0),
         "inStock": raw.get("inStock"),
         "keyword": keyword,

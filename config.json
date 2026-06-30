@@ -2,7 +2,7 @@
   "datasets": {
     "tea": {
       "name": "🍵 茶葉",
-      "scheduled": true,
+      "scheduled": false,
       "domain": "https://www.amazon.co.jp",
       "language": "ja",
       "currency": "JPY",

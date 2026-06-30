@@ -5,8 +5,8 @@ const yen = (n) =>
 const num = (n) => (typeof n === "number" ? n.toLocaleString() : "—");
 
 let allItems = [];
-let sortKey = "reviews";
-let sortDir = -1;
+let sortKey = "price"; // 預設依價格排序
+let sortDir = 1; // 1 = 由低到高（最便宜的排前面）
 let trendChart = null;
 
 async function getJSON(path) {

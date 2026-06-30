@@ -7,6 +7,7 @@ const num = (n) => (typeof n === "number" ? n.toLocaleString() : "—");
 let allItems = [];
 let sortKey = "reviews";
 let sortDir = -1;
+let trendChart = null;
 
 async function getJSON(path) {
   const res = await fetch(path, { cache: "no-store" });
@@ -18,6 +19,9 @@ function showError(msg) {
   const el = document.getElementById("error");
   el.textContent = "⚠️ " + msg;
   el.classList.remove("hidden");
+}
+function clearError() {
+  document.getElementById("error").classList.add("hidden");
 }
 
 function renderCards(summary) {
@@ -47,11 +51,12 @@ function renderCards(summary) {
 
 function renderTrend(history) {
   const ctx = document.getElementById("trendChart");
-  const labels = history.map((h) => h.timestamp.slice(0, 16).replace("T", " "));
-  new Chart(ctx, {
+  if (trendChart) trendChart.destroy(); // 切換品類時先銷毀舊圖，避免重疊/報錯
+  if (!history.length) return;
+  trendChart = new Chart(ctx, {
     type: "line",
     data: {
-      labels,
+      labels: history.map((h) => h.timestamp.slice(0, 16).replace("T", " ")),
       datasets: [
         {
           label: "平均價格 (¥)",
@@ -168,6 +173,7 @@ function wireTableControls() {
 function fillKeywordFilter() {
   const kws = [...new Set(allItems.map((it) => it.keyword))].sort();
   const sel = document.getElementById("kwFilter");
+  sel.innerHTML = '<option value="">全部關鍵字</option>';
   kws.forEach((kw) => {
     const opt = document.createElement("option");
     opt.value = kw;
@@ -176,30 +182,48 @@ function fillKeywordFilter() {
   });
 }
 
-async function init() {
+async function loadDataset(dsId) {
   try {
+    const base = `./data/${dsId}`;
     const [summary, latest, history] = await Promise.all([
-      getJSON("./data/summary.json"),
-      getJSON("./data/latest.json"),
-      getJSON("./data/history/index.json").catch(() => []),
+      getJSON(`${base}/summary.json`),
+      getJSON(`${base}/latest.json`),
+      getJSON(`${base}/history/index.json`).catch(() => []),
     ]);
+    clearError();
 
     document.getElementById("updated").textContent =
       "最後更新：" + new Date(summary.timestamp).toLocaleString("zh-TW");
 
     allItems = latest.items || [];
+    document.getElementById("search").value = "";
     renderCards(summary);
     renderComparison(summary);
-    if (history.length) renderTrend(history);
+    renderTrend(history);
     fillKeywordFilter();
-    wireTableControls();
     renderTable();
   } catch (e) {
     showError(
-      "讀取資料失敗：" + e.message +
-        "。若是剛部署、還沒跑過抓取，data/ 內可能還沒有檔案——先在 GitHub 手動觸發一次 workflow。"
+      `讀取品類「${dsId}」資料失敗：${e.message}。若這個品類還沒抓過，請先跑一次抓取。`
     );
   }
+}
+
+async function init() {
+  wireTableControls();
+  let datasets;
+  try {
+    datasets = await getJSON("./data/datasets.json");
+  } catch (e) {
+    showError("讀取品類清單失敗：" + e.message + "。若是剛部署、還沒跑過抓取，請先觸發一次 workflow。");
+    return;
+  }
+
+  const sel = document.getElementById("dsFilter");
+  sel.innerHTML = datasets.map((d) => `<option value="${d.id}">${d.name}</option>`).join("");
+  sel.addEventListener("change", () => loadDataset(sel.value));
+
+  if (datasets.length) loadDataset(datasets[0].id);
 }
 
 init();

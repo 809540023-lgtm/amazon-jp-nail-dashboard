@@ -1,16 +1,26 @@
 {
-  "domain": "https://www.amazon.co.jp",
-  "language": "ja",
-  "currency": "JPY",
-  "maxItemsPerKeyword": 100,
-  "maxSearchPages": 5,
-  "proxyCountry": "JP",
-  "keywords": [
-    "緑茶",
-    "抹茶",
-    "ほうじ茶",
-    "玄米茶",
-    "烏龍茶",
-    "紅茶 茶葉"
-  ]
+  "datasets": {
+    "tea": {
+      "name": "🍵 茶葉",
+      "scheduled": true,
+      "domain": "https://www.amazon.co.jp",
+      "language": "ja",
+      "currency": "JPY",
+      "proxyCountry": "JP",
+      "maxItemsPerKeyword": 100,
+      "maxSearchPages": 5,
+      "keywords": ["緑茶", "抹茶", "ほうじ茶", "玄米茶", "烏龍茶", "紅茶 茶葉"]
+    },
+    "monitor-24inch": {
+      "name": "🖥 24吋螢幕",
+      "scheduled": false,
+      "domain": "https://www.amazon.co.jp",
+      "language": "ja",
+      "currency": "JPY",
+      "proxyCountry": "JP",
+      "maxItemsPerKeyword": 100,
+      "maxSearchPages": 5,
+      "keywords": ["モニター 24インチ"]
+    }
+  }
 }

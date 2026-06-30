@@ -1,13 +1,17 @@
-"""主流程：抓取 → 比較 → 計算摘要 → 寫檔。
+"""主流程：依品類(dataset)抓取 → 比較 → 計算摘要 → 寫檔。
 
-由 GitHub Actions 排程呼叫：python scraper/run.py
-本機乾跑（不花錢、不需 token）：MOCK=1 python scraper/run.py
+用法
+- 排程/預設（只跑 config 裡 scheduled=true 的品類）：python scraper/run.py
+- 指定品類（可多個）：                              python scraper/run.py tea monitor-24inch
+- 全部品類：                                        python scraper/run.py --all
+- 本機乾跑（假資料、不花錢）：                       MOCK=1 python scraper/run.py
 """
 
 from __future__ import annotations
 
 import json
 import os
+import sys
 from datetime import datetime, timezone
 
 import apify
@@ -34,34 +38,60 @@ def _load_env() -> None:
                 os.environ[key] = value
 
 
-def main() -> None:
-    _load_env()
-    with open(CONFIG_PATH, encoding="utf-8") as f:
-        config = json.load(f)
+def _select_datasets(datasets: dict, argv: list[str]) -> list[str]:
+    """決定這次要跑哪些品類。"""
+    args = [a for a in argv if not a.startswith("-")]
+    if "--all" in argv:
+        return list(datasets)
+    if args:
+        unknown = [a for a in args if a not in datasets]
+        if unknown:
+            raise SystemExit(f"未知的品類：{unknown}；可用：{list(datasets)}")
+        return args
+    return [ds_id for ds_id, cfg in datasets.items() if cfg.get("scheduled")]
 
+
+def run_dataset(ds_id: str, ds_cfg: dict) -> None:
     now = datetime.now(timezone.utc)
     run_id = now.strftime("%Y%m%dT%H%M%SZ")
     timestamp = now.isoformat()
 
-    print(f"[run] runId={run_id} 關鍵字={config['keywords']}")
-
-    items = apify.fetch(config)
-    print(f"[run] 抓到 {len(items)} 筆")
+    print(f"[{ds_id}] 開始抓取，關鍵字={ds_cfg['keywords']}")
+    items = apify.fetch(ds_cfg)
+    print(f"[{ds_id}] 抓到 {len(items)} 筆")
 
     if not items:
-        print("[run] 沒有抓到任何資料，跳過寫檔（避免覆蓋掉好的歷史）")
+        print(f"[{ds_id}] 沒有抓到任何資料，跳過寫檔（避免覆蓋好的歷史）")
         return
 
-    previous = store.load_previous_items()
+    previous = store.load_previous_items(ds_id)
     summary = report.build_summary(items, previous, run_id, timestamp)
-    store.save(items, summary, run_id, timestamp)
+    store.save(ds_id, items, summary, run_id, timestamp)
 
-    o = summary["overall"]
-    c = summary["comparison"]
+    o, c = summary["overall"], summary["comparison"]
     print(
-        f"[run] 完成：商品 {o['count']}、均價 {o['avgPrice']}、均評 {o['avgRating']}；"
+        f"[{ds_id}] 完成：商品 {o['count']}、均價 {o['avgPrice']}、均評 {o['avgRating']}；"
         f"新上架 {c['newCount']}、下架 {c['droppedCount']}、變價 {c['priceChangedCount']}"
     )
+
+
+def main() -> None:
+    _load_env()
+    with open(CONFIG_PATH, encoding="utf-8") as f:
+        config = json.load(f)
+    datasets = config["datasets"]
+
+    # 永遠更新品類清單，讓前端切換選單能看到所有品類
+    store.write_manifest(datasets)
+
+    targets = _select_datasets(datasets, sys.argv[1:])
+    if not targets:
+        print("沒有要跑的品類（沒有 scheduled=true 的品類，也沒指定）。")
+        return
+
+    print(f"[run] 本次品類：{targets}")
+    for ds_id in targets:
+        run_dataset(ds_id, datasets[ds_id])
 
 
 if __name__ == "__main__":

@@ -1,29 +1,7 @@
 {
   "datasets": {
-    "tea": {
-      "name": "🍵 茶葉",
-      "scheduled": false,
-      "domain": "https://www.amazon.co.jp",
-      "language": "ja",
-      "currency": "JPY",
-      "proxyCountry": "JP",
-      "maxItemsPerKeyword": 100,
-      "maxSearchPages": 5,
-      "keywords": ["緑茶 茶葉", "抹茶 粉末", "煎茶 茶葉", "ほうじ茶 茶葉", "玄米茶 茶葉", "烏龍茶 茶葉", "紅茶 茶葉"]
-    },
-    "monitor-24inch": {
-      "name": "🖥 24吋螢幕",
-      "scheduled": false,
-      "domain": "https://www.amazon.co.jp",
-      "language": "ja",
-      "currency": "JPY",
-      "proxyCountry": "JP",
-      "maxItemsPerKeyword": 100,
-      "maxSearchPages": 5,
-      "keywords": ["モニター 24インチ"]
-    },
     "nail-printer": {
-      "name": "💅 自動美甲機（ネイルプリンター）",
+      "name": "💅 商用智能自動美甲機",
       "scheduled": false,
       "domain": "https://www.amazon.co.jp",
       "language": "ja",
@@ -31,7 +9,7 @@
       "proxyCountry": "JP",
       "maxItemsPerKeyword": 100,
       "maxSearchPages": 5,
-      "keywords": ["ネイルプリンター"]
+      "keywords": ["3D ネイルプリンター", "自動 ネイルプリンター"]
     },
     "uv-led-light": {
       "name": "💡 UV/LED硬化燈",

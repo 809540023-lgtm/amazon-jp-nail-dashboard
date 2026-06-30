@@ -1,0 +1,385 @@
+{
+  "runId": "20260630T123050Z",
+  "timestamp": "2026-06-30T12:30:50.700621+00:00",
+  "overall": {
+    "count": 182,
+    "avgPrice": 150473.1,
+    "medianPrice": 137999.0,
+    "minPrice": 1999.0,
+    "maxPrice": 546757.0,
+    "avgRating": 4.18,
+    "totalReviews": 2727
+  },
+  "byKeyword": {
+    "3D ネイルプリンター": {
+      "count": 100,
+      "avgPrice": 173673.7,
+      "medianPrice": 149285.5,
+      "minPrice": 12999.0,
+      "maxPrice": 546757.0,
+      "avgRating": 4.61,
+      "totalReviews": 203
+    },
+    "自動 ネイルプリンター": {
+      "count": 82,
+      "avgPrice": 122976.1,
+      "medianPrice": 126176.0,
+      "minPrice": 1999.0,
+      "maxPrice": 266980.0,
+      "avgRating": 3.97,
+      "totalReviews": 2524
+    }
+  },
+  "topSellers": [
+    {
+      "seller": "JIANGYONG SHOP(品牌已注册，跟卖下测试单0计划投诉）",
+      "count": 12
+    },
+    {
+      "seller": "Annuodi",
+      "count": 10
+    },
+    {
+      "seller": "RUIXUSM",
+      "count": 10
+    },
+    {
+      "seller": "JAINLISHOPP",
+      "count": 8
+    },
+    {
+      "seller": "KHQAG",
+      "count": 8
+    },
+    {
+      "seller": "HSSHZZDMC-配達日（3～7日）",
+      "count": 7
+    },
+    {
+      "seller": "WBYDYS",
+      "count": 7
+    },
+    {
+      "seller": "htgi1510",
+      "count": 6
+    },
+    {
+      "seller": "CAIFENGDD",
+      "count": 5
+    },
+    {
+      "seller": "YHUEGH",
+      "count": 5
+    }
+  ],
+  "comparison": {
+    "hasPrevious": false,
+    "newCount": 182,
+    "droppedCount": 0,
+    "priceChangedCount": 0,
+    "newItems": [
+      {
+        "asin": "B0CP7NKWKX",
+        "title": "プロフェッショナル3Dネイルプリンター爪用ミニプリンター、多機能ポータブルデジタルモバイルネイルペインティングマシン、家庭用またはネイルサロン用の自動スマートネイルプリンターアートマシン,Rosegold",
+        "url": "https://www.amazon.co.jp/dp/B0CP7NKWKX?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61nafiVScFL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "NYMFEA",
+        "seller": "JIANGYONG SHOP(品牌已注册，跟卖下测试单0计划投诉）",
+        "price": 97536.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0G4CPMF56",
+        "title": "AI指輪郭認識搭載 3Dネイルプリンター プロ仕様 2400DPI高精細 ワイヤレスWiFi対応 自爪/ネイルチップ印刷 家庭用 携帯ネイルアートマシン (A)",
+        "url": "https://www.amazon.co.jp/dp/B0G4CPMF56?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71RHlnkfZ3L._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "OLMMT",
+        "seller": "HSSHZZDMC-配達日（3～7日）",
+        "price": 123333.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0FJ63ZXFK",
+        "title": "ミニポータブルネイルペインティングマシン、3D自動ネイルプリンターマシン、ポータブルネイルペインティングマシン 30秒完了、1つで印刷とライイング(ホワイト)",
+        "url": "https://www.amazon.co.jp/dp/B0FJ63ZXFK?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61HHatMCFjL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Erxewim",
+        "seller": "FDHREGDFGVSHNFGDB",
+        "price": 167269.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0H1C7MZCG",
+        "title": "3Dデジタルモバイルネイルアートプリンター、10.1インチタッチスクリーン付き自動スマート、スタジオネイリスト愛好家のための3Dマシン、ゴールド/ローズゴールド",
+        "url": "https://www.amazon.co.jp/dp/B0H1C7MZCG?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61fGZiyoSEL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Generic",
+        "seller": "HGJFSRT",
+        "price": 340756.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0G2BMDK1Z",
+        "title": "ネイルアートプリンター、3Dインテリジェント自動ネイル印刷機、サポートWiFi/DIY/USB、子供/スタジオ用ポータブルネイルペイントマシン Green",
+        "url": "https://www.amazon.co.jp/dp/B0G2BMDK1Z?language=ja",
+        "image": "https://m.media-amazon.com/images/I/711ZoONd8aL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ANXYYDS",
+        "seller": "JAINLISHOPP",
+        "price": 105556.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0CPV2BKNW",
+        "title": "3D スマート ネイル プリンター ロボット デジタル モバイル ネイル アート スタンピング プリンター 10.1 タッチ スクリーン付き 3D ネイル プリンター マシン サポート WiFi/DIY、ネイル スタジオ/ネイリス gold",
+        "url": "https://www.amazon.co.jp/dp/B0CPV2BKNW?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61tZhChFP1L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "HLGKBY",
+        "seller": "KHQAG",
+        "price": 211859.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0D9WKY5GV",
+        "title": "スマートネイルプリンター デスクトップネイルプリントロボット デジタルモバイルネイルアートスタンピングプリンター 3Dネイルプリンターマシン WiFi/DIY対応 ネイルスタジオ/ネイリスト/ネイル用(B)",
+        "url": "https://www.amazon.co.jp/dp/B0D9WKY5GV?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61NEbcMUwHL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "Annuodi",
+        "seller": "Annuodi",
+        "price": 138263.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0FZS1BCKT",
+        "title": "3D ネイル プリンター マシン、3D スマート自動ネイル プリンター、認識機能付き 3D ネイル プリント マシン、Wifi/DIY 対応、10 秒でペイント、女の子の家庭用ネイル用",
+        "url": "https://www.amazon.co.jp/dp/B0FZS1BCKT?language=ja",
+        "image": "https://m.media-amazon.com/images/I/619N+WoW7HL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ToayNia",
+        "seller": "RUIXUSM",
+        "price": 109365.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0FZRL8T49",
+        "title": "インテリジェント3Dネイルペイントマシン、ポータブルデジタルモバイルネイルアートプリンター、サポートWifi/DIY、女の子のホームネイル用のプロのネイルアート機器 A",
+        "url": "https://www.amazon.co.jp/dp/B0FZRL8T49?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61I12iDFMvL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "ToayNia",
+        "seller": "RUIXUSM",
+        "price": 98374.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 5.0,
+        "reviews": 1,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0H3BBDSHG",
+        "title": "3Dネイルアートプリンター, 5インチタッチスクリーン搭載 自動デジタルネイルプリンター APP操作 & UV硬化対応 - 3000種類デザイン DIYネイルマシン サロン 家庭 & 結婚式用",
+        "url": "https://www.amazon.co.jp/dp/B0H3BBDSHG?language=ja",
+        "image": "https://m.media-amazon.com/images/I/6113S8qN74L._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ノーブランド品",
+        "seller": "KKGKX",
+        "price": 241629.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0DMNZ7BW5",
+        "title": "自動ネイルプリントマシン、デジタルモバイルネイルアートプリンター、ミニポータブルスマート3Dネイルアートプリンター、ネイルスタジオ/ネイリスト/ネイル用",
+        "url": "https://www.amazon.co.jp/dp/B0DMNZ7BW5?language=ja",
+        "image": "https://m.media-amazon.com/images/I/410GWQLWQPL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ブランド: HZFAIGLL",
+        "seller": "tianshizhijia",
+        "price": 121899.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B09W22LK38",
+        "title": "RESIONE 3Dプリンターレジン D01S 修復用歯科用モデルレジン インプラント研究モデル LCD DLP MSLA 3D印刷用の反りのない非常に低い収縮を伴う高寸法精度 1000g（貝殻色）",
+        "url": "https://www.amazon.co.jp/dp/B09W22LK38?language=ja",
+        "image": "https://m.media-amazon.com/images/I/612CTBpYxJL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "RI RESIONE",
+        "seller": "XYsugu",
+        "price": 12999.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 5.0,
+        "reviews": 1,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B07KQPZHF8",
+        "title": "コイズミ デジタルネイルプリンター プリネイル ピンク KNP-N800/P",
+        "url": "https://www.amazon.co.jp/dp/B07KQPZHF8?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61GU2YIFlPL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "コイズミ(Koizumi)",
+        "seller": "EMZEQ",
+        "price": 40980.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": 3.84,
+        "reviews": 201,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0G4CFMK7L",
+        "title": "初心者でもプロ級 3Dネイルプリンター コスパ最強 インク付属 2400DPI スマホAPP操作 自宅で簡単ネイルアート 20秒速乾 ギフト贈り物にも (A)",
+        "url": "https://www.amazon.co.jp/dp/B0G4CFMK7L?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71RHlnkfZ3L._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "OLMMT",
+        "seller": "HSSHZZDMC-配達日（3～7日）",
+        "price": 109999.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0H2HYJ6BX",
+        "title": "3Dネイルプリンターマシン, 4800DPI スマート自動ネイルアートプリンター アプリ操作対応 - ミニポータブルDIYネイルペイントマシン 1000種類以上のデザイン搭載 自宅 & サロン用",
+        "url": "https://www.amazon.co.jp/dp/B0H2HYJ6BX?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61chhIpUzWL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "ノーブランド品",
+        "seller": "KKGKX",
+        "price": 150950.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0CP7NXCTF",
+        "title": "3Dネイルプリンターマシン、自動スマートアートネイルプリンター、AIがブラケットの輪郭を認識、WiFi/DIY/USBをサポート、2400DPIの印刷解像度、旅行、パーティー、イベントの持ち込み用,Rosegold",
+        "url": "https://www.amazon.co.jp/dp/B0CP7NXCTF?language=ja",
+        "image": "https://m.media-amazon.com/images/I/6199fV3dEeL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "NYMFEA",
+        "seller": "JIANGYONG SHOP(品牌已注册，跟卖下测试单0计划投诉）",
+        "price": 111999.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0G4CR1PDV",
+        "title": "3Dネイルプリンター 自動 AI指輪郭認識 WiFi対応 2400DPI 携帯用 ネイルチップ印刷可能 家庭用ネイルアートマシン (B)",
+        "url": "https://www.amazon.co.jp/dp/B0G4CR1PDV?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71Webg6cAKL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "OLMMT",
+        "seller": "HSSHZZDMC-配達日（3～7日）",
+        "price": 119999.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0FXQMQWWP",
+        "title": "ポータブルモバイルネイルアートプリンター、ネイルカラー印刷機、3Dスマートコントロールカメラ識別、ホームサロンネイリスト用DIYネイルアート印刷機 FM10 Ink Cartridge",
+        "url": "https://www.amazon.co.jp/dp/B0FXQMQWWP?language=ja",
+        "image": "https://m.media-amazon.com/images/I/31YV-+XltlL._AC_SX300_SY300_QL70_ML2_.jpg",
+        "brand": "ノーブランド品",
+        "seller": "SWSSWS",
+        "price": 13166.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0G4W86RQK",
+        "title": "3Dスマートネイルプリンターマシン、ポータブル4800 Dpiデジタルプリンター、WiFi/DIY、デザインギャラリー付きモバイルアプリによる制御、10秒高速印刷",
+        "url": "https://www.amazon.co.jp/dp/B0G4W86RQK?language=ja",
+        "image": "https://m.media-amazon.com/images/I/61yGpLHn5SL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "aKpJhgD",
+        "seller": null,
+        "price": null,
+        "listPrice": null,
+        "currency": null,
+        "stars": null,
+        "reviews": 0,
+        "inStock": false,
+        "keyword": "3D ネイルプリンター"
+      },
+      {
+        "asin": "B0DKH9SFJH",
+        "title": "3Dネイルプリンターマシン、デジタルモバイルネイルアートプリンター、ネイルフェイスのインテリジェント認識、10秒でクイック描画、ネイルサロンと家庭での使用、サポートWiFi/DIY/USB",
+        "url": "https://www.amazon.co.jp/dp/B0DKH9SFJH?language=ja",
+        "image": "https://m.media-amazon.com/images/I/71XDe3ZlAXL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "brand": "CYMYYDS",
+        "seller": "JIANGYONG SHOP(品牌已注册，跟卖下测试单0计划投诉）",
+        "price": 122051.0,
+        "listPrice": null,
+        "currency": "￥",
+        "stars": null,
+        "reviews": 0,
+        "inStock": true,
+        "keyword": "3D ネイルプリンター"
+      }
+    ],
+    "topRisers": [],
+    "topFallers": []
+  }
+}

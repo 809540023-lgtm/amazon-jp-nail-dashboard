@@ -92,14 +92,14 @@ function changeRow(c, isUp) {
   const cls = isUp ? "delta-up" : "delta-down";
   const sign = c.diff > 0 ? "+" : "";
   return `<div class="change">
-    <a href="${c.url}" target="_blank" rel="noopener" title="${c.title || ""}">${c.title || c.asin}</a>
+    <a href="${c.url}" target="_blank" rel="noopener" title="${c.title || ""}">${c.titleZh || c.title || c.asin}</a>
     <span class="${cls}">${yen(c.oldPrice)} → ${yen(c.newPrice)} (${sign}${c.pct ?? "?"}%)</span>
   </div>`;
 }
 
 function newRow(it) {
   return `<div class="change">
-    <a href="${it.url}" target="_blank" rel="noopener" title="${it.title || ""}">${it.title || it.asin}</a>
+    <a href="${it.url}" target="_blank" rel="noopener" title="${it.title || ""}">${it.titleZh || it.title || it.asin}</a>
     <span class="muted">${it.keyword} · ${yen(it.price)}</span>
   </div>`;
 }
@@ -128,7 +128,7 @@ function renderTable() {
   let rows = allItems.filter((it) => {
     if (kw && it.keyword !== kw) return false;
     if (q) {
-      const hay = ((it.title || "") + " " + (it.brand || "")).toLowerCase();
+      const hay = ((it.titleZh || "") + " " + (it.title || "") + " " + (it.brand || "")).toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -146,7 +146,7 @@ function renderTable() {
   tbody.innerHTML = rows
     .map(
       (it) => `<tr>
-        <td><a href="${it.url}" target="_blank" rel="noopener" title="${it.title || ""}">${it.title || it.asin}</a></td>
+        <td><a href="${it.url}" target="_blank" rel="noopener" title="${it.title || ""}">${it.titleZh || it.title || it.asin}</a></td>
         <td>${it.keyword}</td>
         <td class="num">${yen(it.price)}</td>
         <td class="num">${it.stars != null ? it.stars : "—"}</td>

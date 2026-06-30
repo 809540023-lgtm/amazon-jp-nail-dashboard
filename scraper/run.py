@@ -51,14 +51,28 @@ def _select_datasets(datasets: dict, argv: list[str]) -> list[str]:
     return [ds_id for ds_id, cfg in datasets.items() if cfg.get("scheduled")]
 
 
+def _dedup(items: list[dict]) -> list[dict]:
+    """多關鍵字會抓到重複商品，依 asin 去重（保留第一筆）。沒有 asin 的保留。"""
+    seen: set[str] = set()
+    out: list[dict] = []
+    for it in items:
+        a = it.get("asin")
+        if a and a in seen:
+            continue
+        if a:
+            seen.add(a)
+        out.append(it)
+    return out
+
+
 def run_dataset(ds_id: str, ds_cfg: dict) -> None:
     now = datetime.now(timezone.utc)
     run_id = now.strftime("%Y%m%dT%H%M%SZ")
     timestamp = now.isoformat()
 
     print(f"[{ds_id}] 開始抓取，關鍵字={ds_cfg['keywords']}")
-    items = apify.fetch(ds_cfg)
-    print(f"[{ds_id}] 抓到 {len(items)} 筆")
+    items = _dedup(apify.fetch(ds_cfg))
+    print(f"[{ds_id}] 抓到 {len(items)} 筆（去重後）")
 
     if not items:
         print(f"[{ds_id}] 沒有抓到任何資料，跳過寫檔（避免覆蓋好的歷史）")

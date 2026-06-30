@@ -1,10 +1,18 @@
 [
   {
-    "runId": "20260630T115344Z",
-    "timestamp": "2026-06-30T11:53:44.474672+00:00",
-    "count": 100,
-    "avgPrice": 66031.2,
-    "medianPrice": 14988.0,
-    "avgRating": 4.02
+    "runId": "20260630T123050Z",
+    "timestamp": "2026-06-30T12:30:50.700621+00:00",
+    "count": 200,
+    "avgPrice": 149768.0,
+    "medianPrice": 137999.0,
+    "avgRating": 4.15
+  },
+  {
+    "runId": "20260630T123050Z",
+    "timestamp": "2026-06-30T12:30:50.700621+00:00",
+    "count": 182,
+    "avgPrice": 150473.1,
+    "medianPrice": 137999.0,
+    "avgRating": 4.18
   }
 ]

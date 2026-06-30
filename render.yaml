@@ -1,0 +1,14 @@
+# Render 靜態網站設定（Blueprint）
+# 在 Render 用「New → Blueprint」連到這個 repo，會自動讀這個檔部署 docs/ 為靜態站。
+services:
+  - type: web
+    name: amazon-jp-nail-dashboard
+    runtime: static
+    # 純靜態，不需建置
+    buildCommand: "echo no build needed"
+    staticPublishPath: docs
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache

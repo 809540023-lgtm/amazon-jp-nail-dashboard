@@ -15,9 +15,27 @@ import report
 import store
 
 CONFIG_PATH = os.path.join(os.path.dirname(__file__), "..", "config.json")
+ENV_PATH = os.path.join(os.path.dirname(__file__), "..", ".env")
+
+
+def _load_env() -> None:
+    """本機跑時自動讀取 .env（GitHub Actions 用 Secret，不會有這個檔，直接略過）。
+    不覆蓋已存在的環境變數，所以 GitHub Actions 的 APIFY_TOKEN 仍優先。"""
+    if not os.path.exists(ENV_PATH):
+        return
+    with open(ENV_PATH, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, _, value = line.partition("=")
+            key, value = key.strip(), value.strip().strip('"').strip("'")
+            if key and value and key not in os.environ:
+                os.environ[key] = value
 
 
 def main() -> None:
+    _load_env()
     with open(CONFIG_PATH, encoding="utf-8") as f:
         config = json.load(f)
 
